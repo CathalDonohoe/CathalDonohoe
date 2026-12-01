@@ -2,7 +2,7 @@
 <h3 align="center">Senior Software Engineer · Java · Cloud-native · Security</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/cathal-donohoe-788355169/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/cathal-donohoe-7883551b9/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:cdonohoe1374@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <img src="https://img.shields.io/badge/Open%20to%20work-2EA44F?style=for-the-badge" alt="Open to work"/>
 </p>
